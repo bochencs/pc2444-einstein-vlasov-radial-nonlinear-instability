@@ -1,0 +1,96 @@
+PC-2444 | Python 3.12.13 | SymPy 1.14.0 | NumPy 2.5.5
+EXACT (1) G_hat00 = 2 m_r/r^2
+EXACT (1) G_hat11 = 8 pi p
+EXACT (1) G_hat01 = -8 pi j
+EXACT mass evolution
+EXACT unit mass shell
+EXACT geodesic dr/dt
+EXACT geodesic angular momentum
+EXACT geodesic dw/dt
+EXACT 6D Cartesian radial velocity
+EXACT 6D Cartesian angular momentum squared
+EXACT 6D Cartesian radial force incl. rotation of n
+EXACT 6D Cartesian de/dt
+EXACT 6D Cartesian instantaneous log energy
+EXACT 6D Cartesian (3) frozen log energy
+EXACT 6D Cartesian div_x B
+EXACT 6D Cartesian div_v B
+EXACT 6D Cartesian div_(x,v) B
+EXACT 6D Cartesian transported volume
+EXACT 6D Cartesian transverse pressure kernel
+EXACT 6D Cartesian stress projection
+EXACT 6D Cartesian pressure flux divergence
+EXACT 6D Cartesian force moment after velocity IBP
+EXACT zero inner surface term at x=0
+EXACT 6D Cartesian free weak energy test
+EXACT 3D spherical de/dt
+EXACT 3D spherical instantaneous log energy
+EXACT 3D spherical (3)
+EXACT 3D spherical phase divergence
+EXACT phase Jacobian
+EXACT 3D spherical (12) moment integrand
+EXACT 3D spherical free energy moment
+EXACT isotropic pressure
+EXACT velocity change to log energy
+EXACT cutoff integration by parts
+EXACT beta derivative
+EXACT path prefactor derivative
+EXACT constraint lambda_r
+EXACT field gradient sum
+EXACT (5) exact lapse
+EXACT (5) exact b
+EXACT linear source
+EXACT (12) subtraction without imposing isotropy
+EXACT (12) isotropic background
+EXACT Leibniz lower-end sign
+EXACT (13) moving boundary
+EXACT relative moment kernel
+EXACT path pressure cancellation
+EXACT (14) linear integrated source coefficients
+EXACT (9) transport IBP sign
+EXACT static pullback weight
+EXACT exact action of transport difference on f_*
+EXACT weak residual weight in (8)
+EXACT moment dual weight (11)
+EXACT observation quadratic density
+EXACT K = C_p + D_m
+EXACT weak source + K
+EXACT C_p skew pairing
+EXACT C_p energy integrand even part
+EXACT (17) radial flux derivative
+EXACT D_m B formula
+EXACT D_m B Hermitian kernel (J2 conjugated)
+MATRIX B^2 symmetry from the noncommutative skew relation
+EXACT Jordan obstruction
+EXACT mode correction
+EXACT path IBP
+EXACT Gronwall constant
+EXACT growth at largest cone error
+EXACT cone upper constant
+EXACT observation absorption
+PASS 68 exact SymPy scalar checks and 1 noncommutative matrix identity
+NUMERIC momentum at r=0.002  5.4609e-14
+NUMERIC momentum at r=0.13  6.9400e-16
+NUMERIC momentum at r=0.78  3.9465e-17
+NUMERIC momentum at r=2.2  3.3881e-19
+NUMERIC moving endpoint at speed -0.81  1.8119e-13
+NUMERIC moving endpoint at speed 0  2.7534e-13
+NUMERIC moving endpoint at speed 0.52  5.5378e-13
+NUMERIC weighted skew pairing  1.7347e-18
+NUMERIC weighted Hermitian pairing  8.6736e-19
+NUMERIC velocity parity  0.0000e+00
+NUMERIC weighted odd square (relative)  1.1242e-16
+PASS 11 numerical diagnostics, maximum residual 5.54e-13 (limit 1e-9)
+Lean (version 4.35.0, arm64-apple-darwin24.6.0, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'PC2444.integrated_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2444.path_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2444.uniform_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2444.cone_observation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2444.exit_for_seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2444.cutoff_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2444.energy_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2444.lapse_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2444.flux_cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2444.choose_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC2444.observable_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 11 Lean reductions with standard axioms only
